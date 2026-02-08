@@ -1,0 +1,74 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Good for vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken Manchuria",
+    "description": "Preferred by non vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 3,
+    "productName": "Noodles",
+    "description": "Popular snack item",
+    "stock": false
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Butter Masala",
+    "description": "Creamy North Indian curry",
+    "stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Shawarma",
+    "description": "Middle eastern wrap dish",
+    "stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Chicken Biryani",
+    "description": "Traditional spiced rice dish",
+    "stock": true
+  },
+  {
+    "productId": 7,
+    "productName": "Masala Dosa",
+    "description": "South Indian breakfast favorite",
+    "stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Veg Fried Rice",
+    "description": "Quick and tasty meal option",
+    "stock": false
+  },
+  {
+    "productId": 9,
+    "productName": "Burger",
+    "description": "Classic fast food snack",
+    "stock": true
+  },
+  {
+    "productId": 10,
+    "productName": "French Fries",
+    "description": "Crispy potato snack",
+    "stock": true
+  },
+  {
+    "productId": 11,
+    "productName": "Grilled Sandwich",
+    "description": "Toasted sandwich with fillings",
+    "stock": false
+  },
+  {
+    "productId": 12,
+    "productName": "Cold Coffee",
+    "description": "Chilled coffee beverage",
+    "stock": true
+  }
+]
